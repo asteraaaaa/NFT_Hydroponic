@@ -3,4 +3,8 @@
   <component name="Black">
     <option name="sdkName" value="C:\Users\Dell\miniconda3" />
   </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="NFT_Hydroponic" project-jdk-type="Python SDK" />
+  <component name="PyCharmDSProjectLayout">
+    <option name="id" value="JupyterRightHiddenStructureLayout" />
+  </component>
 </project>
