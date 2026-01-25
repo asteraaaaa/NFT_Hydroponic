@@ -1,12 +1,21 @@
-Our plan 
-- Classification: Which bucket does this harvest fall into? (harvest amount category)
-- Regression: How big will the harvest be? (predict harvest)
-- Clustering: What kinds of plants exist here? (group growth patterns)
-- Time series: What’s likely to happen next? (forecast EC/pH over time)
+# NFT Hydroponic Yield Prediction — Data Mining Project
 
-Question:
-Given today’s conditions, what adjustment makes success more likely?
+This repository contains the full data mining pipeline for an NFT (Nutrient Film Technique) hydroponic farming study.  
+The project focuses on **data preparation, multi-source feature fusion, and machine learning experiments** to analyze and predict crop yield.
 
-To **understand contributing factors** of growth per ecosystem setting. Do the following modelling approach:
-- Separate models per treatment to learn ecosystem-specific growth drivers
-- One unified model to build a deployable, general-purpose predictor
+---
+
+## 📂 Project Structure
+
+```text
+.
+├── Phase01_Data_Inspection/        # Initial data inspection & quality checks
+├── Phase02_Data_Preprocessing/     # Cleaning, transformation, feature preparation & fusion
+├── Phase03_Exploratory_Data_Analysis/ # EDA, visual analysis, patterns & trends
+├── Phase04_Exp-1_Regression/       # Yield prediction (regression models)
+├── Phase04_Exp-2_Classification/   # Yield category classification
+├── Phase04_Exp-3_Clustering/       # Growth/yield pattern clustering
+├── Junk/                           # Scratch work & deprecated notebooks
+├── dataset.xlsx                    # Original dataset (pre-fusion)
+├── requirements.txt                # Python dependencies
+└── README.md
