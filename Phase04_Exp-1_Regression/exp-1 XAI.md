@@ -170,11 +170,3 @@ This directly matches your feature rankings.
 ### Key operational insight (very strong)
 
 > Although ambient conditions exert the strongest influence on yield, explainability results indicate that **precise control of root-zone variables can stabilise yield outcomes under suboptimal environmental conditions**, making them critical levers for operational robustness rather than yield maximisation.
-
-This sentence alone could be highlighted by a marker.
-
----
-
-## Final examiner-safe takeaway (use this verbatim)
-
-> Explainable AI analysis confirms that final hydroponic yield is governed primarily by cumulative environmental exposure rather than short-term variability. Air temperature and light intensity drive yield magnitude, while root-zone variables regulate physiological stability and suppress adverse outcomes. These findings validate the use of mean-based environmental summaries and support targeted control strategies focused on stabilisation rather than aggressive optimisation.
