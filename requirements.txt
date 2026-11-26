@@ -1,1 +1,13 @@
-pandas
+# Tested with Python 3.13 (conda env "NFT_Hydroponic")
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1      # read dataset.xlsx
+joblib>=1.3        # save/load the trained models
+flaml>=2.1         # AutoML comparison (regression_v2.ipynb)
+shap>=0.44         # SHAP explanations (shap.ipynb)
+streamlit>=1.30    # EDA dashboard and HydroYield app
+jupyter
